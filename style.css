@@ -1,0 +1,11 @@
+html{
+    max-width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+}
+.navlinks{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
